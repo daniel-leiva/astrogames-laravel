@@ -1,0 +1,240 @@
+/* Estilo Header Post */
+.header-post{
+    background: #000;
+    background: -moz-linear-gradient(#000,#131313,#1c1c1c 50%,#040404 50%,#000);
+    background: -webkit-linear-gradient(#000,#131313,#1c1c1c 50%,#040404 50%,#000);
+    border-radius: 10px;
+    box-shadow: 0 0 1px rgb(0 0 0 / 40%);
+    position: relative;
+    height: 50px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-family: 'Coda', cursive;
+}
+
+/* Estilo Container Contenido (Cuerpo)*/
+.containerContenido{
+    width:100%;
+}
+
+/* Estilos ContainerPost (contenido principal) */
+.containerPost .card-text{
+    overflow: hidden; 
+    text-overflow: ellipsis;
+    display: -webkit-box; 
+    display: -moz-box; 
+    display: box; -webkit-box-orient: vertical; -moz-box-orient: vertical; 
+    box-orient: vertical; -webkit-line-clamp: 3;
+    line-height: 25px;
+    font-size: medium;
+    
+}
+
+.containerPost{
+    width: 73%; 
+    float:left;
+}
+
+.containerPost .card-title a{
+    transition: all 0.5s;
+
+}
+
+.containerPost .card-title:hover a{
+    color: green;
+    font-size:25px; 
+    text-decoration: underline; 
+}
+
+.containerPost a{
+    text-decoration: none; 
+    color:red;
+    
+} 
+
+.containerPost img{
+    border-right: solid gray 1px;
+    height: 230px;
+    width: 300px;
+}
+
+.containerPost .card-footer{
+    height:40px; 
+    margin-top: 10px; 
+    color:blue; 
+    background-color:gainsboro;
+}
+
+.containerPost .containerColumnas{
+    display: flex; 
+    justify-content: flex-start;
+}
+
+/* Estilos ContainerPlus (contenido extra) */
+.containerPlus{
+    width: 24%; 
+    float:right;
+}
+
+
+.containerPlus .card-title a{
+    transition: all 0.5s;
+
+}
+
+.containerPlus .card-title:hover a{
+    color: green;
+    font-size:20px; 
+    text-decoration: underline; 
+    overflow: hidden; 
+    text-overflow: ellipsis;
+    display: -webkit-box; 
+    display: -moz-box; 
+    display: box; -webkit-box-orient: vertical; -moz-box-orient: vertical; 
+    box-orient: vertical; -webkit-line-clamp: 2;
+
+}
+
+
+
+.containerPlus a{
+    text-decoration: none; 
+    color: red;
+} 
+
+
+.containerPlus img{
+    border-left: solid gray 1px;
+    height: 140px;
+    border-radius: 0px !important;
+
+}
+
+
+.containerPlus .card-text{
+    font-size: small;
+
+}
+
+.containerPlus .card-text{
+    line-height: 20px;
+}
+
+/* Estilos ContainerVJ (columna videojuegos) */
+.containerVJ .card-text{
+    overflow: hidden; 
+    text-overflow: ellipsis;
+    display: -webkit-box; 
+    display: -moz-box; 
+    display: box; -webkit-box-orient: vertical; -moz-box-orient: vertical; 
+    box-orient: vertical; -webkit-line-clamp: 2;
+    line-height: 25px;
+    font-size: medium;
+    
+}
+
+.containerVJ .containerColumnas .card-text{
+    overflow: hidden; 
+    text-overflow: ellipsis;
+    display: -webkit-box; 
+    display: -moz-box; 
+    display: box; -webkit-box-orient: vertical; -moz-box-orient: vertical; 
+    box-orient: vertical; -webkit-line-clamp: 3;
+    line-height: 25px;
+    font-size: medium;
+    
+}
+
+
+.containerVJ{
+    width: 100%;
+}
+
+.containerVJ .card-title a{
+    transition: all 0.5s;
+
+}
+
+.containerVJ .card-title:hover a{
+    color: green;
+    font-size:25px; 
+    text-decoration: underline; 
+}
+
+.containerVJ img{
+    border-right: solid gray 1px;
+    height: 265px;
+    width: 350px;
+}
+
+.containerVJ .card-footer{
+    height:40px; 
+    margin-top: 5px; 
+    color:blue; 
+    background-color:gainsboro;
+}
+
+.containerVJ .containerColumnas{
+    display: flex; 
+    justify-content: flex-start;
+}
+
+/* Estilos ContainerColumnas (detalles de los post)*/
+.containerColumnas p{
+    margin-top: -10px;
+}
+
+.containerColumnas .text-muted{
+    color: green !important;
+
+}
+
+
+/*Estilos Carousel*/
+.carousel-inner{
+    height:400px; 
+    border: 1px solid grey; 
+    background-color:black;
+}
+
+
+.carousel-inner .carousel-item img{
+    height:400px; 
+    width:80%; 
+    border-left: solid white 2px; 
+    border-right: solid white 2px; 
+
+}
+
+/* Estilo Texto Multicolor*/
+.textoMulticolor {
+    background-image: linear-gradient(to right,#010038, #293A80, #537EC5, #F39422);
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/*Estilo iconos*/
+.iconos{
+    width: 35px;
+    height:35px;
+}
+
+.saludo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15px;
+
+}
+
