@@ -27,7 +27,7 @@ Portal web y foro de videojuegos desarrollado con Laravel para la gestión y con
 
 ## Contexto y estado del proyecto
 
-Proyecto académico desarrollado como portal informativo y foro temático de videojuegos con Laravel.
+Proyecto académico desarrollado como portal informativo y foro temático de videojuegos con Laravel; no está preparado para producción.
 
 Limitaciones y observaciones comprobadas en el código actual:
 - Las rutas de contenido (`/noticias`, `/reviews`, `/guias`, `/eventos`, `/videojuegos`) exigen autenticación (`auth:sanctum` y `verified`), pero la verificación de permisos de administrador (`is_admin`) se aplica en las vistas Blade y no mediante middleware/policies en los controladores.
