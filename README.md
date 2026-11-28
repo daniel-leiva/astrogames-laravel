@@ -1,64 +1,39 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400"></a></p>
+# AstroGames Laravel
 
-<p align="center">
-<a href="https://travis-ci.org/laravel/framework"><img src="https://travis-ci.org/laravel/framework.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Portal web y foro de videojuegos desarrollado con Laravel para la gestión y consulta de noticias, reseñas, guías, eventos, catálogo de videojuegos y comentarios entre usuarios.
 
-## About Laravel
+## Vista previa
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+| Inicio de sesión y registro | Panel principal y noticias |
+| :---: | :---: |
+| ![Inicio de sesión y registro](docs/screenshots/Diapositiva19.JPG) | ![Panel principal y noticias](docs/screenshots/Diapositiva20.JPG) |
+| **Catálogo de videojuegos y detalle** | **Comentarios y manual de usuario** |
+| ![Catálogo de videojuegos y detalle](docs/screenshots/Diapositiva21.JPG) | ![Comentarios y manual de usuario](docs/screenshots/Diapositiva22.JPG) |
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Características principales
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- Autenticación y gestión de perfil de usuarios con Laravel Jetstream, Fortify y Sanctum (registro, inicio de sesión, verificación de correo, sesiones y autenticación de dos factores).
+- Control de acceso por rol (`is_admin` e `is_autor` en `users`) para habilitar acciones de publicación y edición en vistas.
+- Gestión CRUD de **Noticias** y **Guías** (sobre la tabla `posts` diferenciada por `tipo_post`) con subida de portada y sección de comentarios (`comentario__posts`).
+- Gestión CRUD de **Reviews** con calificación, conclusión, portada y comentarios propios (`comentario__reviews`).
+- Gestión CRUD de **Eventos** y **Catálogo de Videojuegos** con tablas auxiliares (género, clasificación, plataforma, desarrollador, idioma y tipo de lista).
 
-## Learning Laravel
+## Tecnologías utilizadas
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+- **Backend:** PHP (`^8.0.2`), Laravel (`^9.19`), Laravel Jetstream (`^2.10`), Laravel Fortify, Laravel Sanctum (`^3.0`), Livewire (`^2.5`)
+- **Frontend:** Blade, Tailwind CSS (`^3.1.0`), Alpine.js (`^3.0.6`), Bootstrap 5 (CDN), Vite (`^3.0.0`), Axios
+- **Base de datos:** MySQL (migraciones Eloquent relacionales)
+- **Localización:** `amendozaaguiar/laraveles-spanish-for-jetstream` (`^1.6`)
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Contexto y estado del proyecto
 
-## Laravel Sponsors
+Proyecto académico desarrollado como portal informativo y foro temático de videojuegos con Laravel.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+Limitaciones y observaciones comprobadas en el código actual:
+- Las rutas de contenido (`/noticias`, `/reviews`, `/guias`, `/eventos`, `/videojuegos`) exigen autenticación (`auth:sanctum` y `verified`), pero la verificación de permisos de administrador (`is_admin`) se aplica en las vistas Blade y no mediante middleware/policies en los controladores.
+- Los controladores `TarjetaClienteController` y `MetodoPagoController` están vacíos sin rutas asignadas, y no se incluyen seeders con datos iniciales ni pruebas personalizadas fuera de la suite base de Jetstream.
+- Los recursos gráficos almacenados en `public/imagenes/` corresponden a portadas y material promocional de videojuegos comerciales utilizados únicamente con fines académicos de demostración.
 
-### Premium Partners
+## Autor y colaboradores
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+- **Daniel Alejandro Arita Leiva** — Desarrollo del proyecto (único contribuyente registrado en el historial Git).
